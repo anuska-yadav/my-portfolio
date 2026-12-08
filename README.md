@@ -8,7 +8,7 @@ and projects I have built while learning and practicing software development.
 ## 👩‍💻 About Me
 
 Hi! I'm Anuska Yadav, a student and aspiring software developer interested
-in web development, programming, and problem solving.
+in web development, machine learning, and problem solving.
 
 ## 🚀 Featured Projects
 
